@@ -1,0 +1,4 @@
+interface:
+  display_name: "武戏导演"
+  short_description: "编排中文武戏与玄幻战斗提示词，支持三十秒导演简写、粗稿扩写与高速短镜"
+  default_prompt: "使用 $wuxi-action-director，根据我的参考图或打斗草稿，写一版可直接用于视频模型的中文高速战斗提示词，并跑完机械自检。"
